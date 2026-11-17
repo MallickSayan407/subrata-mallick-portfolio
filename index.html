@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Subrata Mallick — Java full-stack developer</title>
-<meta name="description" content="Portfolio of Subrata Mallick, an ECE graduate building full-stack applications with Java, Spring Boot, MySQL, Python and React.">
+<meta name="description" content="Portfolio of Subrata Mallick, an ECE graduate building full-stack and AI-powered applications with Java, Spring Boot, MySQL, Python, React and Next.js.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -49,19 +49,20 @@
  <div class="skills rv"><span class="mono" style="display:block;padding:24px 0 8px">Skills</span>
   <dl>
    <div class="sk"><dt class="mono">Languages</dt><dd>Java, C++, Python, JavaScript, TypeScript, C</dd></div>
-   <div class="sk"><dt class="mono">Backend</dt><dd>Spring Boot, Spring Data JPA, Hibernate, REST APIs, FastAPI, DTOs, Validation, Exception Handling</dd></div>
-   <div class="sk"><dt class="mono">Frontend</dt><dd>HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Recharts</dd></div>
-   <div class="sk"><dt class="mono">Database</dt><dd>MySQL, SQL</dd></div>
-   <div class="sk"><dt class="mono">AI and ML</dt><dd>scikit-learn, Machine Learning, Face Recognition, InsightFace, Gemini Multimodal API, Prompt Engineering</dd></div>
-   <div class="sk"><dt class="mono">Tools</dt><dd>Git, GitHub, Gradle, Postman, Swagger/OpenAPI, IntelliJ IDEA</dd></div>
+   <div class="sk"><dt class="mono">Backend</dt><dd>Spring Boot, Spring Security, Spring Data JPA, Hibernate, Flyway, REST APIs, FastAPI, Flask, DTOs, Validation</dd></div>
+   <div class="sk"><dt class="mono">Frontend</dt><dd>HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Vite, Recharts</dd></div>
+   <div class="sk"><dt class="mono">Database</dt><dd>MySQL, SQL, Flyway Migrations, H2</dd></div>
+   <div class="sk"><dt class="mono">AI and ML</dt><dd>scikit-learn, Pandas, NumPy, OpenCV, Face Recognition, Gemini Multimodal API, Prompt Engineering</dd></div>
+   <div class="sk"><dt class="mono">Tools</dt><dd>Git, GitHub, Gradle, Postman, Swagger/OpenAPI, JUnit 5, pytest, IntelliJ IDEA, Vercel, Render, Railway</dd></div>
    <div class="sk"><dt class="mono">Core</dt><dd>DSA, OOP, DBMS</dd></div>
+   <div class="sk"><dt class="mono">Spoken Languages</dt><dd>English, Hindi, Bengali</dd></div>
   </dl>
  </div>
  <div class="rv"><span class="mono" style="display:block;margin-top:70px">Get in touch</span>
   <div class="contact" style="margin-top:16px">
    <a href="mailto:mallicksayan407@gmail.com"><span class="mono">Email</span>mallicksayan407@gmail.com</a>
    <a href="tel:+918240035364"><span class="mono">Phone</span>+91 82400 35364</a>
-   <a href="https://www.linkedin.com/in/subrata-mallick-3b4ba4352"><span class="mono">Social</span>LinkedIn ↗</a>
+   <a href="https://www.linkedin.com/in/subrata-mallick-3b4ba435"><span class="mono">Social</span>LinkedIn ↗</a>
    <a href="https://github.com/MallickSayan407"><span class="mono">Code</span>GitHub ↗</a>
    <p><span class="mono">Location</span>Garulia, West Bengal</p>
   </div>
@@ -81,7 +82,19 @@
 <section id="projects"><div class="wrap">
  <div class="rv" style="margin-bottom:60px"><span class="mono">( 03 )</span><h2 class="big" style="margin-top:14px">Projects</h2></div>
  <div class="rv">
- <details class="pj" open><summary><span class="mono">01</span><div><h3>SchoolBuddy.ai — AI-Powered Multimodal Educational Tutor</h3><small>Java 21, Spring Boot, Next.js, React, TypeScript, MySQL, Gemini API, Tailwind CSS</small></div><i class="pl"></i></summary>
+ <details class="pj" open><summary><span class="mono">01</span><div><h3>Academy Management System — Role-Based Academic Platform</h3><small>Java 21, Spring Boot 3.5, Spring Security, MySQL, Flyway, Next.js 14, Python, OpenCV</small></div><i class="pl"></i></summary>
+  <div class="pb"><div>
+   <p class="lead" style="font-size:1rem;margin:0 0 18px">Role-based academic management platform with database-enforced integrity and a secured face-recognition attendance service.</p>
+   <div class="links"><a href="https://github.com/MallickSayan407/academy-management">Source on GitHub ↗</a></div>
+   <ul>
+    <li>Built a full-stack academic administration platform with separate Admin, Teacher and Student portals, covering departments, sessions, semesters, enrollment, subject allocation, attendance, assignments and leave workflows. The domain model contains 19 JPA entities mapped to 19 MySQL tables, with 7 enum-driven workflows.</li>
+    <li>Designed 16 versioned Flyway migrations with database-level integrity rules, including one ACTIVE enrollment per student, a composite foreign key for attendance consistency, and unique class-teacher and daily-attendance constraints.</li>
+    <li>Secured the layered Spring Boot REST API with Spring Security role-based access control, session authentication, CSRF protection, BCrypt password hashing, forced password-change filtering and centralized 401/403 handling. Credentials and keys are supplied through environment variables.</li>
+    <li>Implemented an assignment lifecycle (Draft, Published and Closed) with configurable multi-attempt submissions (default limit of 3), late-submission tracking, and marks and feedback for each attempt.</li>
+    <li>Integrated an isolated Flask/OpenCV staff-attendance microservice using YuNet and SFace to generate 128-dimensional embeddings. Three internal endpoints use HMAC-SHA256 signed requests; Spring Boot encrypts stored templates and makes the final attendance decision.</li>
+    <li>Added 56 JUnit 5 test classes (669 test annotations) and 8 pytest tests covering controllers, services, repositories, security and face integration. Documented APIs with Swagger/OpenAPI and built a three-portal Next.js frontend that proxies /api/* requests to the backend.</li>
+   </ul></div></div></details>
+ <details class="pj" open><summary><span class="mono">02</span><div><h3>SchoolBuddy.ai — AI-Powered Multimodal Educational Tutor</h3><small>Java 21, Spring Boot, Next.js, React, TypeScript, MySQL, Gemini API, Tailwind CSS</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://schoolbuddy-frontend.vercel.app">Live site ↗</a><a href="https://github.com/MallickSayan407/schoolbuddy-frontend">Frontend on GitHub ↗</a><a href="https://github.com/MallickSayan407/schoolbuddy-backend">Backend on GitHub ↗</a></div>
    <ul>
@@ -91,7 +104,7 @@
     <li>Developed a responsive Next.js/React frontend with grade and subject selection, image upload, conversation UI, Markdown/KaTeX rendering and real-time AI interaction.</li>
     <li>Implemented mathematical response normalization and educational prompting for LaTeX formatting, age-appropriate explanations and structured step-by-step solutions; deployed frontend on Vercel, backend on Render and database on Aiven MySQL.</li>
    </ul></div></div></details>
- <details class="pj"><summary><span class="mono">02</span><div><h3>Cricket Analytics</h3><small>Java 21, Spring Boot, MySQL, Python, React, JavaScript, Recharts</small></div><i class="pl"></i></summary>
+ <details class="pj"><summary><span class="mono">03</span><div><h3>Cricket Analytics</h3><small>Java 21, Spring Boot, MySQL, Python, React, JavaScript, Recharts</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://cricket-analytics-two.vercel.app">Live site ↗</a><a href="https://github.com/MallickSayan407/CricketAnalytics">Source on GitHub ↗</a></div>
    <ul>
@@ -100,7 +113,7 @@
     <li>An ODI match prediction service in Python and scikit-learn, served through FastAPI and wired into the Spring Boot backend.</li>
     <li>A Monte Carlo ODI tournament simulator that estimates qualification and championship probabilities.</li>
    </ul></div></div></details>
- <details class="pj"><summary><span class="mono">03</span><div><h3>Face Attendance System</h3><small>Java 21, Spring Boot, MySQL, Python, InsightFace, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
+ <details class="pj"><summary><span class="mono">04</span><div><h3>Face Attendance System</h3><small>Java 21, Spring Boot, MySQL, Python, InsightFace, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://github.com/MallickSayan407/face-attendance-system">Source on GitHub ↗</a></div>
    <ul>
@@ -108,7 +121,7 @@
     <li>REST APIs for employee management, image upload, attendance tracking, duplicate prevention and attendance summaries, using DTOs and centralized exception handling.</li>
     <li>A Python InsightFace recognition service integrated with the backend, plus a web frontend for managing employees and marking attendance by face.</li>
    </ul></div></div></details>
- <details class="pj"><summary><span class="mono">04</span><div><h3>Employee Management System</h3><small>Java 21, Spring Boot, MySQL, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
+ <details class="pj"><summary><span class="mono">05</span><div><h3>Employee Management System</h3><small>Java 21, Spring Boot, MySQL, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://github.com/MallickSayan407/employee-management">Source on GitHub ↗</a></div>
    <ul>
@@ -132,7 +145,7 @@
 <section id="hobbies"><div class="wrap">
  <div class="rv"><span class="mono">( 05 )</span><h2 class="big" style="margin-top:14px">Hobbies</h2></div>
  <div class="hob rv"><span>Cricket</span><span>Football</span><span>Recitation</span></div>
- <p class="lead rv" style="max-width:820px;color:var(--mut)">SchoolBuddy.ai is my latest project; Cricket Analytics is another major full-stack project.</p>
+ <p class="lead rv" style="max-width:820px;color:var(--mut)">Academy Management System is my latest full-stack project, combining role-based academic workflows, database integrity and secure staff face-recognition attendance.</p>
 </div></section>
 
 <section id="resume"><div class="wrap" style="text-align:center">
@@ -146,7 +159,7 @@
 <footer><div class="wrap">
  <div class="fr"><span class="mono">mallicksayan407@gmail.com</span><a class="mono" href="#top">Back to top ↑</a></div>
  <div class="big">Subrata Mallick</div>
- <div class="fr"><span class="mono">© 2026 Subrata Mallick</span><span class="mono"><a href="https://github.com/MallickSayan407">GitHub</a> · <a href="https://www.linkedin.com/in/subrata-mallick-3b4ba4352">LinkedIn</a></span></div>
+ <div class="fr"><span class="mono">© 2026 Subrata Mallick</span><span class="mono"><a href="https://github.com/MallickSayan407">GitHub</a> · <a href="https://www.linkedin.com/in/subrata-mallick-3b4ba435">LinkedIn</a></span></div>
 </div></footer>
 
 <script src="script.js" defer></script>

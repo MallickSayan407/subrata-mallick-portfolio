@@ -8,7 +8,7 @@ $('#th').onclick=function(){var t=R.dataset.theme=='dark'?'light':'dark';setT(t)
 $('#mb').onclick=function(){$('#nv').classList.toggle('o')};
 document.querySelectorAll('#nv a').forEach(function(a){a.onclick=function(){$('#nv').classList.remove('o')}});
 /* marquee */
-var sk='Java,Spring Boot,React,Next.js,Python,MySQL,FastAPI,Gemini API,InsightFace,scikit-learn,Hibernate,TypeScript'.split(',');
+var sk='Java,Spring Boot,Spring Security,MySQL,Flyway,Next.js,React,Python,OpenCV,Flask,FastAPI,Gemini API,scikit-learn,TypeScript,JUnit 5,pytest,Swagger/OpenAPI'.split(',');
 var mh='';for(var k=0;k<2;k++)sk.forEach(function(s,i){mh+=(i%2?'<em>'+s+'</em>':s)+'<span>✦</span>'});$('#mq').innerHTML=mh;
 /* loader */
 var n=0,ld=$('#ld'),nn=$('#n'),iv=setInterval(function(){n+=Math.ceil(Math.random()*9);if(n>=100){n=100;clearInterval(iv);setTimeout(function(){ld.classList.add('out');document.body.classList.add('ready');R.classList.add('ready')},250)}nn.textContent=(n<10?'0':'')+n},40);
