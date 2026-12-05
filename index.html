@@ -30,7 +30,7 @@
   <span class="mono">Hello</span>
   <h1><span><i>Subrata</i></span><span><i>Mallick</i></span></h1>
   <div class="hero-row">
-   <p>Java full-stack developer building full-stack and AI-powered applications with Spring Boot, React/Next.js, Python, MySQL and modern AI services.</p>
+   <p>Java full-stack and AI engineer building secure backend systems, multi-agent AI applications and scalable full-stack products with Spring Boot, Python, React/Next.js and modern cloud technologies.</p>
    <div class="btns"><a class="btn f" href="#projects">See my projects ↓</a><a class="btn" href="https://subrata-mallick-portfolio.vercel.app/assets/Subrata_Mallick_Resume.pdf">Download resume</a></div>
   </div>
  </div>
@@ -48,13 +48,15 @@
  </div>
  <div class="skills rv"><span class="mono" style="display:block;padding:24px 0 8px">Skills</span>
   <dl>
-   <div class="sk"><dt class="mono">Languages</dt><dd>Java, C++, Python, JavaScript, TypeScript, C</dd></div>
-   <div class="sk"><dt class="mono">Backend</dt><dd>Spring Boot, Spring Security, Spring Data JPA, Hibernate, Flyway, REST APIs, FastAPI, Flask, DTOs, Validation</dd></div>
-   <div class="sk"><dt class="mono">Frontend</dt><dd>HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Vite, Recharts</dd></div>
-   <div class="sk"><dt class="mono">Database</dt><dd>MySQL, SQL, Flyway Migrations, H2</dd></div>
-   <div class="sk"><dt class="mono">AI and ML</dt><dd>scikit-learn, Pandas, NumPy, OpenCV, Face Recognition, Gemini Multimodal API, Prompt Engineering</dd></div>
-   <div class="sk"><dt class="mono">Tools</dt><dd>Git, GitHub, Gradle, Postman, Swagger/OpenAPI, JUnit 5, pytest, IntelliJ IDEA, Vercel, Render, Railway</dd></div>
-   <div class="sk"><dt class="mono">Core</dt><dd>DSA, OOP, DBMS</dd></div>
+   <div class="sk"><dt class="mono">Languages</dt><dd>Java, Python, JavaScript, TypeScript, C++, C</dd></div>
+   <div class="sk"><dt class="mono">Core</dt><dd>Data Structures and Algorithms, OOP, DBMS</dd></div>
+   <div class="sk"><dt class="mono">Backend</dt><dd>Spring Boot, Spring Security, JPA/Hibernate, Flyway, FastAPI, Flask, REST APIs, Async I/O, Streaming, Swagger/OpenAPI</dd></div>
+   <div class="sk"><dt class="mono">System Design</dt><dd>Caching, Request Coalescing, Idempotency, Load Shedding, Rate Limiting, Circuit Breakers, Capacity Estimation</dd></div>
+   <div class="sk"><dt class="mono">Frontend</dt><dd>React, Next.js, Tailwind CSS, Vite, Recharts, HTML, CSS</dd></div>
+   <div class="sk"><dt class="mono">Database</dt><dd>MySQL, Redis, SQLite, SQL, H2</dd></div>
+   <div class="sk"><dt class="mono">AI and ML</dt><dd>scikit-learn, Isolation Forest, TF-IDF, Pandas, NumPy, OpenCV, OCI Generative AI APIs, Prompt Engineering, Multi-Agent Systems</dd></div>
+   <div class="sk"><dt class="mono">Security</dt><dd>RBAC, CSRF, BCrypt, HMAC, MITRE ATT&amp;CK, Intrusion and Fraud Detection</dd></div>
+   <div class="sk"><dt class="mono">Tools and DevOps</dt><dd>Git, Docker, Kubernetes HPA, Terraform, Prometheus, k6, Postman, JUnit 5, pytest, Vercel, Render, Railway, Oracle Cloud Infrastructure</dd></div>
    <div class="sk"><dt class="mono">Spoken Languages</dt><dd>English, Hindi, Bengali</dd></div>
   </dl>
  </div>
@@ -82,7 +84,27 @@
 <section id="projects"><div class="wrap">
  <div class="rv" style="margin-bottom:60px"><span class="mono">( 03 )</span><h2 class="big" style="margin-top:14px">Projects</h2></div>
  <div class="rv">
- <details class="pj" open><summary><span class="mono">01</span><div><h3>Academy Management System — Role-Based Academic Platform</h3><small>Java 21, Spring Boot 3.5, Spring Security, MySQL, Flyway, Next.js 14, Python, OpenCV</small></div><i class="pl"></i></summary>
+  <details class="pj" open><summary><span class="mono">01</span><div><h3>BankShield — Multi-Agent Fraud and Intrusion Defense</h3><small>Python, FastAPI, Multi-Agent Systems, Isolation Forest, MITRE ATT&CK</small></div><i class="pl"></i></summary>
+  <div class="pb"><div>
+   <div class="links"><a href="https://bankshield-dashboard-gules.vercel.app/">Live dashboard ↗</a><a href="https://github.com/MallickSayan407/bankshield">Source on GitHub ↗</a></div>
+   <ul>
+    <li>Built a defensive multi-agent security platform for banking and e-commerce workflows, coordinating six agents for log and intrusion detection, account takeover, fraud analysis, attribution, response and analyst support.</li>
+    <li>Implemented 29 detection rules, risk scoring, MITRE ATT&CK mapping and optional Isolation Forest anomaly detection to evaluate suspicious activity and produce real-time allow, step-up, hold or block decisions.</li>
+    <li>Added incident relationship tracing with a union-find data structure and tamper-evident audit records using SHA-256 hash chaining.</li>
+    <li>Optimized the in-process event-processing benchmark from approximately 1.3k to 6.1k events per second, with p99 latency improving from 3.12 ms to 0.55 ms. These are local benchmark results, not production traffic measurements.</li>
+    <li>Added 12 tests covering detection and response workflows.</li>
+   </ul></div></div></details>
+ <details class="pj"><summary><span class="mono">02</span><div><h3>EduSolve — Multi-Agent AI Exam and Homework Solver</h3><small>Python, FastAPI, OCI Generative AI, Redis, Docker, Multi-Agent Systems</small></div><i class="pl"></i></summary>
+  <div class="pb"><div>
+   <div class="links"><a href="https://edusolve-frontend-five.vercel.app/">Live application ↗</a><a href="https://github.com/MallickSayan407/EduSolve">Source on GitHub ↗</a></div>
+   <ul>
+    <li>Developed a multi-agent educational problem-solving platform that accepts text and photo-based questions, coordinating six agents for vision, routing, analysis, solving, diagram generation and verification.</li>
+    <li>Integrated FastAPI with OCI Generative AI and Redis, supporting streamed NDJSON responses, mathematical LaTeX output and diagrams rendered through Mermaid and SVG.</li>
+    <li>Implemented tiered L1/L2 caching, request coalescing, admission control, load shedding, brownout handling, retries, circuit breakers and model fallback for resilient request processing.</li>
+    <li>Added Prometheus metrics and automated tests, with seven unit tests covering core application behavior.</li>
+    <li>Load-tested with 500 simulated concurrent users and a simulated 850 ms upstream. In that test, p95 latency improved from approximately 5.2 s to 1.0 s, throughput increased from 42 to 70 requests per second, and upstream calls decreased by 66%. These are simulated benchmark results, not production OCI measurements.</li>
+   </ul></div></div></details>
+<details class="pj" open><summary><span class="mono">03</span><div><h3>Academy Management System — Role-Based Academic Platform</h3><small>Java 21, Spring Boot 3.5, Spring Security, MySQL, Flyway, Next.js 14, Python, OpenCV</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <p class="lead" style="font-size:1rem;margin:0 0 18px">Role-based academic management platform with database-enforced integrity and a secured face-recognition attendance service.</p>
    <div class="links"><a href="https://github.com/MallickSayan407/academy-management">Source on GitHub ↗</a></div>
@@ -94,7 +116,7 @@
     <li>Integrated an isolated Flask/OpenCV staff-attendance microservice using YuNet and SFace to generate 128-dimensional embeddings. Three internal endpoints use HMAC-SHA256 signed requests; Spring Boot encrypts stored templates and makes the final attendance decision.</li>
     <li>Added 56 JUnit 5 test classes (669 test annotations) and 8 pytest tests covering controllers, services, repositories, security and face integration. Documented APIs with Swagger/OpenAPI and built a three-portal Next.js frontend that proxies /api/* requests to the backend.</li>
    </ul></div></div></details>
- <details class="pj" open><summary><span class="mono">02</span><div><h3>SchoolBuddy.ai — AI-Powered Multimodal Educational Tutor</h3><small>Java 21, Spring Boot, Next.js, React, TypeScript, MySQL, Gemini API, Tailwind CSS</small></div><i class="pl"></i></summary>
+ <details class="pj" open><summary><span class="mono">04</span><div><h3>SchoolBuddy.ai — AI-Powered Multimodal Educational Tutor</h3><small>Java 21, Spring Boot, Next.js, React, TypeScript, MySQL, Gemini API, Tailwind CSS</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://schoolbuddy-frontend.vercel.app">Live site ↗</a><a href="https://github.com/MallickSayan407/schoolbuddy-frontend">Frontend on GitHub ↗</a><a href="https://github.com/MallickSayan407/schoolbuddy-backend">Backend on GitHub ↗</a></div>
    <ul>
@@ -104,7 +126,7 @@
     <li>Developed a responsive Next.js/React frontend with grade and subject selection, image upload, conversation UI, Markdown/KaTeX rendering and real-time AI interaction.</li>
     <li>Implemented mathematical response normalization and educational prompting for LaTeX formatting, age-appropriate explanations and structured step-by-step solutions; deployed frontend on Vercel, backend on Render and database on Aiven MySQL.</li>
    </ul></div></div></details>
- <details class="pj"><summary><span class="mono">03</span><div><h3>Cricket Analytics</h3><small>Java 21, Spring Boot, MySQL, Python, React, JavaScript, Recharts</small></div><i class="pl"></i></summary>
+ <details class="pj"><summary><span class="mono">05</span><div><h3>Cricket Analytics</h3><small>Java 21, Spring Boot, MySQL, Python, React, JavaScript, Recharts</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://cricket-analytics-two.vercel.app">Live site ↗</a><a href="https://github.com/MallickSayan407/CricketAnalytics">Source on GitHub ↗</a></div>
    <ul>
@@ -113,7 +135,7 @@
     <li>An ODI match prediction service in Python and scikit-learn, served through FastAPI and wired into the Spring Boot backend.</li>
     <li>A Monte Carlo ODI tournament simulator that estimates qualification and championship probabilities.</li>
    </ul></div></div></details>
- <details class="pj"><summary><span class="mono">04</span><div><h3>Face Attendance System</h3><small>Java 21, Spring Boot, MySQL, Python, InsightFace, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
+ <details class="pj"><summary><span class="mono">06</span><div><h3>Face Attendance System</h3><small>Java 21, Spring Boot, MySQL, Python, InsightFace, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://github.com/MallickSayan407/face-attendance-system">Source on GitHub ↗</a></div>
    <ul>
@@ -121,7 +143,7 @@
     <li>REST APIs for employee management, image upload, attendance tracking, duplicate prevention and attendance summaries, using DTOs and centralized exception handling.</li>
     <li>A Python InsightFace recognition service integrated with the backend, plus a web frontend for managing employees and marking attendance by face.</li>
    </ul></div></div></details>
- <details class="pj"><summary><span class="mono">05</span><div><h3>Employee Management System</h3><small>Java 21, Spring Boot, MySQL, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
+ <details class="pj"><summary><span class="mono">07</span><div><h3>Employee Management System</h3><small>Java 21, Spring Boot, MySQL, HTML, CSS, JavaScript</small></div><i class="pl"></i></summary>
   <div class="pb"><div>
    <div class="links"><a href="https://github.com/MallickSayan407/employee-management">Source on GitHub ↗</a></div>
    <ul>
@@ -137,6 +159,8 @@
  <div class="cards rv">
   <div class="card"><span class="mono">Wipro TalentNext · July to October 2025</span><h3>Java Full Stack — Digital Skills Readiness Program</h3><p>Course completion certificate. Certificate ID TNext_SE_25_J_250010441.</p>
    <div class="links" style="margin:auto 0 0"><a href="https://subrata-mallick-portfolio.vercel.app/assets/Wipro_TalentNext_Java_Full_Stack_Certificate.pdf">View certificate ↗</a><a href="https://subrata-mallick-portfolio.vercel.app/assets/Wipro_TalentNext_Java_Full_Stack_Certificate.pdf" download>Download</a></div></div>
+  <div class="card"><span class="mono">Oracle University · November 2026</span><h3>Oracle Cloud Infrastructure Certified Architect Associate</h3><p>Oracle Cloud Infrastructure certification. Credential ID: 333480728OCI26CAA. Valid through November 20, 2028.</p>
+   <div class="links" style="margin:auto 0 0"><a href="assets/Oracle_Cloud_Infrastructure_Certified_Architect_Associate.pdf">View certificate ↗</a><a href="assets/Oracle_Cloud_Infrastructure_Certified_Architect_Associate.pdf" download>Download</a></div></div>
   <div class="card"><span class="mono">Eastern Railway · 7 to 31 July 2025</span><h3>Industrial training, Sealdah Division</h3><p>Completed in EI, telecom works, OFC, LC gate, UTS and PRS, and certified by the Senior Divisional Signal &amp; Telecom Engineer, Sealdah.</p>
    <div class="links" style="margin:auto 0 0"><a href="https://subrata-mallick-portfolio.vercel.app/assets/Eastern_Railway_Training_Certificate.pdf">View certificate ↗</a><a href="https://subrata-mallick-portfolio.vercel.app/assets/Eastern_Railway_Training_Certificate.pdf" download>Download</a></div></div>
  </div>
@@ -145,7 +169,7 @@
 <section id="hobbies"><div class="wrap">
  <div class="rv"><span class="mono">( 05 )</span><h2 class="big" style="margin-top:14px">Hobbies</h2></div>
  <div class="hob rv"><span>Cricket</span><span>Football</span><span>Recitation</span></div>
- <p class="lead rv" style="max-width:820px;color:var(--mut)">Academy Management System is my latest full-stack project, combining role-based academic workflows, database integrity and secure staff face-recognition attendance.</p>
+ <p class="lead rv" style="max-width:820px;color:var(--mut)">My projects explore secure full-stack platforms, multi-agent AI systems, fraud and intrusion defense, educational technology, machine learning and data analytics.</p>
 </div></section>
 
 <section id="resume"><div class="wrap" style="text-align:center">
