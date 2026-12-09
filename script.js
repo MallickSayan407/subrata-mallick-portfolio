@@ -1,10 +1,11 @@
 document.documentElement.classList.add('js');
 var R=document.documentElement,$=function(s){return document.querySelector(s)};
 
-/* ===== 6 themes, cross-fading, auto-change every 30 s ===== */
+/* ===== 10 themes, cross-fading, auto-change every 30 s ===== */
 var TH=[
  {id:'dark',bg:'#050507'},{id:'navy',bg:'#0a0f2c'},{id:'magenta',bg:'#08040a'},
- {id:'light',bg:'#f4faff'},{id:'gold',bg:'#070705'},{id:'violet',bg:'#07050d'}
+ {id:'light',bg:'#f4faff'},{id:'gold',bg:'#070705'},{id:'violet',bg:'#07050d'},
+ {id:'whitepink',bg:'#fff7fa'},{id:'whitered',bg:'#fffafa'},{id:'whitemaroon',bg:'#fffaf8'},{id:'whiteblue',bg:'#f6fbff'}
 ],ti=0,tmr=null;
 function auto(){var h=new Date().getHours();return h>=6&&h<18?3:0}
 function setT(i){

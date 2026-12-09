@@ -21,6 +21,14 @@
 :root[data-theme="gold"]{--bg:#070705;--fg:#f6f1dc;--mut:#9a957c;--line:#2a2815;--acc:#ffd60a;--acc2:#ff9f0a;--card:#12110a;color-scheme:dark}
 /* 6 Black + purple */
 :root[data-theme="violet"]{--bg:#07050d;--fg:#f0eaff;--mut:#9488b8;--line:#241b3d;--acc:#a855f7;--acc2:#7c3aed;--card:#0f0a1c;color-scheme:dark}
+/* 7 White + pink */
+:root[data-theme="whitepink"]{--bg:#fff7fa;--fg:#2a0f1a;--mut:#8a5f70;--line:#f4d6e2;--acc:#d6246e;--acc2:#ff7eb3;--card:#fff;color-scheme:light}
+/* 8 White + red */
+:root[data-theme="whitered"]{--bg:#fffafa;--fg:#1a0a0a;--mut:#7d5c5c;--line:#f2d6d6;--acc:#d01f2f;--acc2:#ff5a5f;--card:#fff;color-scheme:light}
+/* 9 White + maroon */
+:root[data-theme="whitemaroon"]{--bg:#fffaf8;--fg:#1f0d10;--mut:#7a5b5f;--line:#ecd9da;--acc:#800020;--acc2:#b8475c;--card:#fff;color-scheme:light}
+/* 10 White + powder blue */
+:root[data-theme="whiteblue"]{--bg:#f6fbff;--fg:#0b1a26;--mut:#5b7385;--line:#d4e7f2;--acc:#2f7fae;--acc2:#8fcbe8;--card:#fff;color-scheme:light}
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px;height:auto}
